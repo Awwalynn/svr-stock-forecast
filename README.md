@@ -38,7 +38,16 @@ Data includes:
 
 ## 🧩 Model Overview
 - Algorithm: **Support Vector Regression (SVR)**
-- Kernel: `rbf, linear & polynomial`
+- Kernel : `rbf, linear & polynomial`
+- Kernel Parameter :
+        kernel: [rbf, linear],
+        C: [0.1, 1, 10, 100, 1000],
+        gamma: [0.0001, 0.001, 0.01, 0.1, 1, scale],
+        epsilon: [0.0001, 0.001, 0.01, 0.1]
+        kernel: [poly],
+        C: [0.1, 1, 10, 100, 1000],
+        gamma: [0.0001, 0.001, 0.01, 0.1, 1, scale],
+        degree: [2, 3, 4]
 - Hyperparameter tuning: **GridSearchCV**
 - Data Split: **80/20**
 - Evaluation Metrics: **MAE**, **RMSE**, **R² Score**, **MAPE**
